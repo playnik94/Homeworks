@@ -1,0 +1,21 @@
+# Среда и настройки
+.idea/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+*.pth
+*.pt
+*.tgz
+*.zip
+*.tar.gz
+
+
+**/data/
+**/processed_data/
+**/flower
+**/model_weights.pth
+**/model.pth
+**/processed_train_data_images.pt
+**/jpg
